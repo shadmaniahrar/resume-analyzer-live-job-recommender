@@ -1,0 +1,5 @@
+streamlit
+GROQ
+pymupdf
+python-dotenv
+apify-client
